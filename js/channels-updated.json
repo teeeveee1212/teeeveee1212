@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-31T12:00:14Z",
-  "live_count": 3449,
-  "vod_count": 95788,
-  "total": 99237,
+  "updated_utc": "2027-01-01T12:00:13Z",
+  "live_count": 3451,
+  "vod_count": 95206,
+  "total": 98657,
   "live_categories": 27,
-  "vod_categories": 61,
+  "vod_categories": 60,
   "source": "webrats m3u_plus"
 }
